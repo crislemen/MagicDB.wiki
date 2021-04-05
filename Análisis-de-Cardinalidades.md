@@ -1,6 +1,6 @@
 **CARTA**(nombre, tipo, descripción, símbolo_expansión, coste_mana, fuerza, resistencia, precio)
 
-![carta-expansion](imgs/logo/banner.png)
+![carta-expansion](../imagenes/relaciones-entidades/carta-expansion.png)
 
 **FORMATO**(nombre, descripción, tipo)
 
