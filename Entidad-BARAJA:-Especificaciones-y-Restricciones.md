@@ -1,0 +1,1 @@
+# Entidad BARAJA: Especificaciones y Restricciones
