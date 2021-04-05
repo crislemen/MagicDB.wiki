@@ -1,5 +1,5 @@
   * [Home](https://github.com/crislemen/MagicDB/wiki)
-  * []()
+  * [Planteamiento del problema](https://github.com/crislemen/MagicDB/wiki/Planteamiento-del-problema)
   * [Hoja de especificaciones](https://github.com/crislemen/MagicDB/wiki/Hoja-de-especificaciones)
     * [Entidad CARTA](https://github.com/crislemen/MagicDB/wiki/Entidad-CARTA:-Especificaciones-y-Restricciones)
     * [Entidad FORMATO](https://github.com/crislemen/MagicDB/wiki/Entidad-FORMATO:-Especificaciones-y-Restricciones)
