@@ -1,0 +1,1 @@
+# Entidad MANA: Especificaciones y Restricciones
