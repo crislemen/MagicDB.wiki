@@ -1,5 +1,3 @@
-# Entidad CARTA: Especificaciones y Restricciones
-
 ## Especificaciones 
 
 **CARTA(nombre, tipo, descripción, símbolo_expansión, coste_mana, fuerza, resistencia, precio)**
