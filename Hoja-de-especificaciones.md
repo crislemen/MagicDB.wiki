@@ -1,22 +1,9 @@
-# Especificaciones y restricciones
+# Hoja de especificaciones y restricciones
 
-## Entidad CARTA
+Para evitar confusiones a la hora de la creación de la base de datos con sus diferentes entidades se tendrán en cuanta una serie de especificaciones para cada entidad al igual que una serie de restricciones
 
-**CARTA(nombre, tipo, descripción, símbolo_expansión, coste_mana, fuerza, resistencia, precio)**
-
-- nombre -> nombre de la carta el cual es único
-- tipo -> tipo de carta(criatura, elfo..)
-- descripción -> descripción de lo que hace la carta
-- símbolo_expansión -> símbolo de expansión de la carta
-- coste_mana -> coste de mana de la carta para jugarla
-- fuerza -> fuerza de la carta(daño)
-- resistencia -> resistencia de la carta(vida)
-- precio -> precio de la carta(dinero real)
-
-## Entidad MANA
-
-## Entidad FORMATO
-
-## Entidad BARAJA
-
-## Entidad EXPANSIÓN
+- ### [Entidad Carta](https://github.com/crislemen/MagicDB/wiki/Entidad-MANA:-Especificaciones-y-Restricciones)
+- ### [Entidad Formato](https://github.com/crislemen/MagicDB/wiki/Entidad-FORMATO:-Especificaciones-y-Restricciones)
+- ### [Entidad Expansión](https://github.com/crislemen/MagicDB/wiki/Entidad-EXPANSI%C3%93N:-Especificaciones-y-Restricciones)
+- ### [Entidad Baraja](https://github.com/crislemen/MagicDB/wiki/Entidad-BARAJA:-Especificaciones-y-Restricciones)
+- ### [Entidad Mana](https://github.com/crislemen/MagicDB/wiki/Entidad-MANA:-Especificaciones-y-Restricciones)
