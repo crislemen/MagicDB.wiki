@@ -1,1 +1,0 @@
-# Entidad CARTA: Especificaciones y Restricciones
