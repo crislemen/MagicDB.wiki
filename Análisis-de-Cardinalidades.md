@@ -1,11 +1,24 @@
-**CARTA**(nombre, tipo, descripción, símbolo_expansión, coste_mana, fuerza, resistencia, precio)
+# Entidades
 
-![relacion carta-expansion](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-expansion.png)
+- **CARTA**(nombre, tipo, descripción, símbolo_expansión, coste_mana, fuerza, resistencia, precio)
 
-**FORMATO**(nombre, descripción, tipo)
+- **FORMATO**(nombre, descripción, tipo)
 
-**EXPANSIÓN**(nombre, fecha_lanzamiento, símbolo)
+- **EXPANSIÓN**(nombre, fecha_lanzamiento, símbolo)
 
-**BARAJA**(nombre, formato, precio, número_cartas, balance_mana, colores_baraja)
+- **BARAJA**(nombre, formato, precio, número_cartas, balance_mana, colores_baraja)
 
-**MANA**(nombre, tipo, descripción, mana_produce)
+- **MANA**(nombre, tipo, descripción, mana_produce)
+
+# Relaciones
+- Relación carta pertenece a formato
+
+![relación carta-expansion](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-expansion.png)
+
+- Relación carta tiene formato
+
+![relación carta-formato](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-formato.png)
+
+- Relación expansión posee formato
+
+
