@@ -1,0 +1,1 @@
+# Entidad EXPANSIÓN: Especificaciones y Restricciones
