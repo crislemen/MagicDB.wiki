@@ -1,0 +1,1 @@
+# Entidad FORMATO: Especificaciones y Restricciones
