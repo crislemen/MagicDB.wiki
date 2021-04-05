@@ -22,3 +22,7 @@
 - Relación expansión posee formato
 
 ![relación expansión-formato](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/expansion-formato.png)
+
+- Relación ISA de baraja
+
+![relación ISA de baraja](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/ISA-baraja.png)
