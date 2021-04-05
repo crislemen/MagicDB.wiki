@@ -21,4 +21,4 @@
 
 - Relación expansión posee formato
 
-
+![relación expansión-formato](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/expansion-formato.png)
