@@ -1,9 +1,11 @@
   * [Home]()
-  * [Installation]()
-  * [Usage]()
-    * [Tutorial mode]()
-    * [Init mode]()
-    * [Command line modifiers]()
-  * [Roadmap]()
+  * []()
+  * [Hoja de especificaciones]()
+    * [Entidad CARTA]()
+    * [Entidad FORMATO]()
+    * [Entidad EXPANSIÓN]()
+    * [Entidad BARAJA]()
+    * [Entidad MANA]()
+  * []()
 
 
