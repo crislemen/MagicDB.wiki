@@ -2,4 +2,6 @@
 
 ## Especificaciones
 
+**EXPANSIÓN(símbolo, nombre, fecha_lanzamiento)**
+
 ## Restricciones
