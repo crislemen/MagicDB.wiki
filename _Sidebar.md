@@ -1,11 +1,11 @@
   * [Home]()
   * []()
   * [Hoja de especificaciones]()
-    * [Entidad CARTA]()
-    * [Entidad FORMATO]()
-    * [Entidad EXPANSIÓN]()
-    * [Entidad BARAJA]()
-    * [Entidad MANA]()
+    * [Entidad CARTA](https://github.com/crislemen/MagicDB/wiki/Entidad-CARTA:-Especificaciones-y-Restricciones)
+    * [Entidad FORMATO](https://github.com/crislemen/MagicDB/wiki/Entidad-FORMATO:-Especificaciones-y-Restricciones)
+    * [Entidad EXPANSIÓN](https://github.com/crislemen/MagicDB/wiki/Entidad-EXPANSI%C3%93N:-Especificaciones-y-Restricciones)
+    * [Entidad BARAJA](https://github.com/crislemen/MagicDB/wiki/Entidad-BARAJA:-Especificaciones-y-Restricciones)
+    * [Entidad MANA](https://github.com/crislemen/MagicDB/wiki/Entidad-MANA:-Especificaciones-y-Restricciones)
   * []()
 
 
