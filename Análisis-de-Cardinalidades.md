@@ -1,6 +1,6 @@
 **CARTA**(nombre, tipo, descripción, símbolo_expansión, coste_mana, fuerza, resistencia, precio)
 
-![carta-expansion](../imagenes/relaciones-entidades/carta-expansion.png)
+![relacion carta-expansion](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-expansion.png)
 
 **FORMATO**(nombre, descripción, tipo)
 
