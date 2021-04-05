@@ -1,4 +1,4 @@
-  * [Home]()
+  * [Home](https://github.com/crislemen/MagicDB/wiki)
   * []()
   * [Hoja de especificaciones]()
     * [Entidad CARTA](https://github.com/crislemen/MagicDB/wiki/Entidad-CARTA:-Especificaciones-y-Restricciones)
