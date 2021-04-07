@@ -11,4 +11,6 @@
 - resistencia -> resistencia de la carta(vida)
 - precio -> precio de la carta(dinero real)
 
+![imagen de entidad carta](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/entidad-carta.png)
+
 ## Restricciones
