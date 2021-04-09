@@ -7,5 +7,5 @@
     * [Entidad BARAJA](https://github.com/crislemen/MagicDB/wiki/Entidad-BARAJA:-Especificaciones-y-Restricciones)
     * [Entidad MANA](https://github.com/crislemen/MagicDB/wiki/Entidad-MANA:-Especificaciones-y-Restricciones)
   * [Relaciones ](https://github.com/crislemen/MagicDB/wiki/An%C3%A1lisis-de-Cardinalidades-y-Entidades)
-![imagen de entidad baraja](https://raw.githubusercontent.com/crislemen/MagicDB/develop/imagenes/relaciones-entidades/ISA-baraja.png)
+
 
