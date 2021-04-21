@@ -3,5 +3,5 @@
 
 ## Indice
 * [Casos de uso](https://github.com/crislemen/MagicDB/wiki/Casos-de-Uso)
-* Diagrama de Estado
+* [Diagrama de Estados](https://github.com/crislemen/MagicDB/wiki/Diagrama-de-Estados)
 * Diagrama de Actividades
