@@ -8,6 +8,8 @@
     * [Entidad MANA](https://github.com/crislemen/MagicDB/wiki/Entidad-MANA:-Especificaciones-y-Restricciones)
   * [Relaciones ](https://github.com/crislemen/MagicDB/wiki/An%C3%A1lisis-de-Cardinalidades-y-Entidades)
   * [Aplicacion](https://github.com/crislemen/MagicDB/wiki/Aplicacion)
+    * [Caso de Uso](https://github.com/crislemen/MagicDB/wiki/Casos-de-Uso)
+
 
 
 
