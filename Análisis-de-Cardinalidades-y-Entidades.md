@@ -9,6 +9,7 @@
 - **BARAJA**(nombre, formato, precio, número_cartas, balance_mana, colores_baraja)
 
 - **MANA**(nombre, tipo, descripción, mana_produce)
+- **ARTISTA**(nombre, apellido1,apellido2,numero_artes)
 
 # Relaciones
 - Relación carta pertenece a formato
