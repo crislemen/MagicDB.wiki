@@ -11,7 +11,7 @@
   * [Aplicacion](https://github.com/crislemen/MagicDB/wiki/Aplicacion)
     * [Caso de Uso](https://github.com/crislemen/MagicDB/wiki/Casos-de-Uso)
     * [Diagrama de Estados](https://github.com/crislemen/MagicDB/wiki/Diagrama-de-Estados)
-    *![Diagrama de actividades](https://github.com/crislemen/MagicDB/wiki/Diagrama-de-Actividades)
+    * [Diagrama de actividades](https://github.com/crislemen/MagicDB/wiki/Diagrama-de-Actividades)
 
 
 
