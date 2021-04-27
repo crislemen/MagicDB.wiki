@@ -23,6 +23,8 @@
 - Relación expansión posee formato
 
 ![relación expansión-formato](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/expansion-formato.png)
+- Relación Carta Participa Artista
+![relacion carta-artista](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-artista.png)
 
 - Relación ISA de baraja
 
