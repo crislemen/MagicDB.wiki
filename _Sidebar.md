@@ -11,7 +11,7 @@
   * [Modelo Entidad-Relación](https://github.com/crislemen/MagicDB/wiki/Modelo-Entidad-Relacion)
   * [Aplicacion](https://github.com/crislemen/MagicDB/wiki/Aplicacion)
     * [Diagramas](https://github.com/crislemen/MagicDB/wiki/Diagramas)
-
+    * [Manual de Instalacion](https://github.com/crislemen/MagicDB/wiki/Manual-de-Instalaci%C3%B3n)
 
 
 
