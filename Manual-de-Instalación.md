@@ -21,3 +21,10 @@ Una vez descargado esto ejecutaremos el archivo descargado y permitimos que haga
 Si todo a ido correctamente nos debería de funcionar nuestro programa si abrimos el archivo de este.
 
 ### Linux
+Para la instalación de java en Linux debemos abrir una terminal y poner los siguientes comandos:  
+
+`sudo apt-update`
+
+para que se actualizen los repositorios
+
+`sudo apt-get install default-jre`
