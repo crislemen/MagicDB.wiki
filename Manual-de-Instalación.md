@@ -3,8 +3,8 @@
 > maquina virtual java 1.8 o superior  
 
 **Requisitos mínimos de hardware para el correcto funcionamiento**  
->Procesador, al menos Un Intel Pentium.  
-> Al menos  1GB de memoria RAM  
+>Procesador, al menos Un Intel i5.  
+> Al menos  4GB de memoria RAM  
 
 **Instalación de la maquina virtual de java**
 ### Windows
