@@ -1,6 +1,7 @@
 ![](https://github.com/crislemen/MagicDB/blob/develop/imagenes/logo/MTG.png)
 
-[<style>
+|:---|
+|[<style>
 *,
 *::before,
 *::after { box-sizing: border-box; }
@@ -109,4 +110,4 @@ body {
   <div class="card_part card_part-four">
   </div>
 
-</div>]()
+</div>]()|
