@@ -9,6 +9,7 @@
     * [Entidad ARTISTA](https://github.com/crislemen/MagicDB/wiki/Entidad-ARTISTA.Especificaciones--y-Restricciones)
   * [Relaciones ](https://github.com/crislemen/MagicDB/wiki/An%C3%A1lisis-de-Cardinalidades-y-Entidades)
   * [Modelo Entidad-Relación](https://github.com/crislemen/MagicDB/wiki/Modelo-Entidad-Relacion)
+  * [Paso a tabla y Normalización](https://github.com/crislemen/MagicDB/wiki/Paso-a-tabla-y-Normalizaci%C3%B3n)
   * [Aplicacion](https://github.com/crislemen/MagicDB/wiki/Aplicacion)
     * [Diagramas](https://github.com/crislemen/MagicDB/wiki/Diagramas)
     * [Manual de Instalacion](https://github.com/crislemen/MagicDB/wiki/Manual-de-Instalaci%C3%B3n)
