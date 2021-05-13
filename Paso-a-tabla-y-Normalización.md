@@ -63,7 +63,19 @@ ARTISTA(**codigo**,nombre,apellido1,apellido2,numero_artes)
 FORMATO(**nombre**,descripcion,baneo)  
 EXPANSION(**simbolo**,nombre,fecha_lanzamiento)  
 
+### Segunda y Tercera forma normal
+Como no tenemos tablas con claves primarias conjuntas ni hay atributos que dependan transitivamente de otros atributos ya tenemos la base de datos normalizada  
 
 
 
-
+BARAJA(_**codigo**_,nombre,precio,numero_cartas,balance_mana)  
+BARAJA-FORMATO(**_codigo_baraja_,formato**)  
+BARAJA-COLORES(**_codigo_baraja_,colores**)  
+CARTA(**nombre**,tipo,descripcion,coste_mana,fuerza,resistencia,precio,_codigo_artista,nombre_formato,simbolo_expansión_)  
+MANA(**nombre**,tipo,descripcion_)  
+MANA-PRODUCE(**_nombre_mana_,mana_produce**)  
+BARAJA_MANA(_**codigo_baraja,nombre_mana**_)  
+BARAJA_CARTA(_**codigo_baraja,nombre_carta**_)  
+ARTISTA(**codigo**,nombre,apellido1,apellido2,numero_artes)  
+FORMATO(**nombre**,descripcion,baneo)  
+EXPANSION(**simbolo**,nombre,fecha_lanzamiento)  
