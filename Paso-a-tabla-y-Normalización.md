@@ -21,6 +21,7 @@ CARTA(**_nombre_**,tipo,descripcion,coste_mana,fuerza,resistencia,precio,_codigo
 
 
 Finalmente el paso a tabla queda de la siguiente manera:  
+
 BARAJA(**codigo**,nombre,formato,precio,numero_cartas,balance_mana)  
 CARTA(**nombre**,tipo,descripcion,coste_mana,fuerza,resistencia,precio,_codigo_artista,nombre_formato,simbolo_expansión_)  
 MANA(**nombre**,tipo,descripcion,mana_produce)  
@@ -51,6 +52,7 @@ BARAJA-COLORES(**_codigo_baraja_,colores**)
 MANA-PRODUCE(nombre_mana,mana_produce)  
 
 Con esto las tablas quedarían de la siguiente manera en primera forma normal:  
+
 BARAJA(_**codigo**_,nombre,precio,numero_cartas,balance_mana)  
 BARAJA-FORMATO(**_codigo_baraja_,formato**)  
 BARAJA-COLORES(**_codigo_baraja_,colores**)  
