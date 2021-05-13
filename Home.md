@@ -1,6 +1,6 @@
 ![](https://github.com/crislemen/MagicDB/blob/develop/imagenes/logo/MTG.png)
 
-[<html>
+[](<html>
 
 <head>
     <style>
@@ -131,4 +131,4 @@
     </div>
 </body>
 
-</html>]()
+</html>)
