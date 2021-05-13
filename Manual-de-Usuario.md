@@ -5,3 +5,5 @@ El Usuario cuando arranque el programa le saldrá un menú en el que ponga lo qu
 * En el caso de que le de a la opción de salir saldrá del programa.  
 
 * Por ultimo si pone cualquier numero que no sea 1 o 2 saldrá un mensaje en el que ponga "Debes poner un número entre 1 y 2"
+
+>Nota: Como la aplicación está en desarrollo no podemos adjuntar capturas de su funcionamiento.
