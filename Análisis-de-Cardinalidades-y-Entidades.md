@@ -27,7 +27,3 @@
 - Relación Carta Participa Artista
 
 ![relacion carta-artista](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-artista.png)
-
-- Relación ISA de baraja
-
-![relación ISA de baraja](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/ISA-baraja.png)
