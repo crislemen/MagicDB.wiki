@@ -1,6 +1,6 @@
 ![](https://github.com/crislemen/MagicDB/blob/develop/imagenes/logo/MTG.png)
 
-![<style>
+[<style>
 *,
 *::before,
 *::after { box-sizing: border-box; }
