@@ -22,14 +22,16 @@ CARTA(**_nombre_**,tipo,descripcion,coste_mana,fuerza,resistencia,precio,_codigo
 
 Finalmente el paso a tabla queda de la siguiente manera:  
 
-BARAJA(**codigo**,nombre,formato,precio,numero_cartas,balance_mana)  
-CARTA(**nombre**,tipo,descripcion,coste_mana,fuerza,resistencia,precio,_codigo_artista,nombre_formato,simbolo_expansión_)  
-MANA(**nombre**,tipo,descripcion,mana_produce)  
-BARAJA_MANA(_**codigo_baraja,nombre_mana**_)  
-BARAJA_CARTA(_**codigo_baraja,nombre_carta**_)  
-ARTISTA(**codigo**,nombre,apellido,numero_artes)  
-FORMATO(**nombre**,descripcion,baneo)  
-EXPANSION(**simbolo**,nombre,fecha_lanzamiento)  
+|Entidad|Atributos|
+|:---|:---:|
+|BARAJA|(**codigo**,nombre,formato,precio,numero_cartas,balance_mana)|
+|CARTA|(**nombre**,tipo,descripcion,coste_mana,fuerza,resistencia,precio,_codigo_artista,nombre_formato,simbolo_expansión_)|
+|MANA|(**nombre**,tipo,descripcion,mana_produce)|
+|BARAJA_MANA|(_**codigo_baraja,nombre_mana**_)|
+|BARAJA_CARTA|(_**codigo_baraja,nombre_carta**_)|
+|ARTISTA|(**codigo**,nombre,apellido,numero_artes)|
+|FORMATO|(**nombre**,descripcion,baneo)|
+|EXPANSION|(**simbolo**,nombre,fecha_lanzamiento)|
 
 ## Normalización
 ### Primera forma normal
@@ -53,6 +55,13 @@ MANA-PRODUCE(nombre_mana,mana_produce)
 
 Con esto las tablas quedarían de la siguiente manera en primera forma normal:  
 
+|Entidad|Atributos|
+|:---|:---:|
+|||
+|||
+|||
+|||
+|||
 BARAJA(_**codigo**_,nombre,precio,numero_cartas,balance_mana)  
 BARAJA-FORMATO(**_codigo_baraja_,formato**)  
 BARAJA-COLORES(**_codigo_baraja_,colores**)  
