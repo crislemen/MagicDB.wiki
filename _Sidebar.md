@@ -12,8 +12,8 @@
   * [Paso a tabla y Normalización](https://github.com/crislemen/MagicDB/wiki/Paso-a-tabla-y-Normalizaci%C3%B3n)
   * [Aplicacion](https://github.com/crislemen/MagicDB/wiki/Aplicacion)
     * [Diagramas](https://github.com/crislemen/MagicDB/wiki/Diagramas)
-    * [Manual de Instalacion](https://github.com/crislemen/MagicDB/wiki/Manual-de-Instalaci%C3%B3n)
-    * [Manual de usuario](https://github.com/crislemen/MagicDB/wiki/Manual-de-Usuario)
+    * [Usage: Manual de Instalacion](https://github.com/crislemen/MagicDB/wiki/Manual-de-Instalaci%C3%B3n)
+    * [Usage: Manual de usuario](https://github.com/crislemen/MagicDB/wiki/Manual-de-Usuario)
 
 
 
