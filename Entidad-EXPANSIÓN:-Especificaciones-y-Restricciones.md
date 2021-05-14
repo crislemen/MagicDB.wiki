@@ -9,3 +9,6 @@
 ![imagen entidad expansión](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/entidad-expansion.png)
 
 ## Restricciones
+
+- El símbolo de la expansión es único y no puede haber otra expansión con el mismo símbolo
+- Una expansión siempre tendrá una fecha de lanzamiento
