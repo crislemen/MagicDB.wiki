@@ -3,5 +3,5 @@
 
 ## Indice
 * [Diagramas](https://github.com/crislemen/MagicDB/wiki/Diagramas)
-* [Diagrama de Estados](https://github.com/crislemen/MagicDB/wiki/Diagrama-de-Estados)
-* Diagrama de Actividades
+* [Manual de instalación](https://github.com/crislemen/MagicDB/wiki/Manual-de-Instalaci%C3%B3n)
+* [Manual de usuario](https://github.com/crislemen/MagicDB/wiki/Manual-de-Usuario)
