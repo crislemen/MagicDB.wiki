@@ -10,3 +10,7 @@
 ![imagen de entidad mana](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/entidad-mana.png)
 
 ## Restricciones
+
+- El nombre del mana es único
+- Un mana solo puede ser de un tipo
+- Un mana puede producir uno mana de un tipo, de varios o de todos incluso
