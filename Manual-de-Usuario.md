@@ -1,9 +1,49 @@
-### Manual de Usuario
-El Usuario cuando arranque el programa le saldrá un menú en el que ponga lo que puede hacer . En este caso será buscar carta y salir del programa.  
-* En el caso de que le dé a buscar carta pondrás un nombre de la carta y te saldrá la carta seleccionada a buscar. Si esta carta no está el programa te pondrá el siguiente mensaje : "No se ha podido encontrar la carta seleccionada"
+##  Manual de Usuario
+La aplicación tendrá un menú en el que empezará con 3 opciones:
+* 0.Salir
+* 1.Entrar como administrador
+* 2.Entrar como usuario  
+![imagen primer menú]()
 
-* En el caso de que le de a la opción de salir saldrá del programa.  
+## Modo Administrador  
+Si elegimos la opción del modo administrador se nos abrirá otro menú en el que nos dará las siguientes opciones:
+* 0.Salir
+* 1.Insertar una Carta
+* 2.Modificar una Carta
+* 3.Buscar una Carta  
+![menú-admin]()
 
-* Por ultimo si pone cualquier numero que no sea 1 o 2 saldrá un mensaje en el que ponga "Debes poner un número entre 1 y 2"
+**Opción Insertar**
 
->Nota: Como la aplicación está en desarrollo no podemos adjuntar capturas de su funcionamiento.
+Si elegimos esta opción la aplicacion te pedirá que insertes los valores uno a uno de la carta a insertar para que la aplicacion coja los valores e insertarlos en la base de datos.Si has puesto bien los valores.Si no has hecho correctamente imprimirá un error en pantalla.  
+![insertarCarta]()
+
+**Opción Modificar**
+
+Si elegimos modificar una carta te pedirá primero el id de la carta a modificar.Cuando haya encontrado la carta. La aplicación te pedirá que introduzcas los valores para modificar esa carta.Si todo ha funcionado correctamente saldrá un texto en pantalla que pondrá."Carta modificada correctamente".Si no ha encontrado la id de la carta saldrá un error en pantalla.Lo mismo pasará si ingresa valores que no reconoce la aplicación  
+![modificarCarta]()
+
+**Opción Buscar** 
+Si elegimos buscar una carta se nos abrirá otro menu en el que nos dará tres opciones:
+* 1.Buscar por ID
+* 2.Buscar por nombre
+* 3.Buscar por coste de maná  
+![buscarCarta]()
+
+
+Cuando entremos en una de estas tres opciones nos pedirá que ingresemos el valor de busqueda que habremos elegido anteriormente y si es correcto imprimirá la carta deseada a encontrar.  
+![buscarCarta2]()
+
+## Modo Usuario  
+Si entramos en el modo usuario se nos abrirá un menú en el que nos dará 2 opciones
+
+* 0.Salir
+* 1.Buscar  
+![menu-user]()
+
+**Opción Buscar** 
+Si elegimos buscar una carta se nos abrirá otro menu en el que nos dará tres opciones:
+* 1.Buscar por ID
+* 2.Buscar por nombre
+* 3.Buscar por coste de maná  
+![buscarCarta]()
