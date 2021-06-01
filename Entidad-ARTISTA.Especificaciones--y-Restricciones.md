@@ -8,4 +8,4 @@
 - apellido2 -> segundo apellido del artista
 - numero_artes -> el numero de artes que lleva el artista
 
-![entidad-artista](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/diagrama-artista.png)
+![entidad-artista](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/diagrama-artista.png)
