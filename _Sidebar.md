@@ -1,4 +1,4 @@
-  * [<img src="https://github.com/crislemen/MagicDB/blob/mani/imagenes/icons/home-icon-silhouette.png" width="15px" height="15px"/> Home](https://github.com/crislemen/MagicDB/wiki)
+  * [<img src="https://github.com/crislemen/MagicDB/blob/main/imagenes/icons/home-icon-silhouette.png" width="15px" height="15px"/> Home](https://github.com/crislemen/MagicDB/wiki)
   * [<img src="https://github.com/crislemen/MagicDB/blob/main/imagenes/icons/education.png" width="15px" height="15px"/> Planteamiento del problema](https://github.com/crislemen/MagicDB/wiki/Planteamiento-del-problema)
   * [<img src="https://github.com/crislemen/MagicDB/blob/main/imagenes/icons/writing.png" width="15px" height="15px"/> Hoja de especificaciones](https://github.com/crislemen/MagicDB/wiki/Hoja-de-especificaciones)
     * [Entidad CARTA](https://github.com/crislemen/MagicDB/wiki/Entidad-CARTA:-Especificaciones-y-Restricciones)
