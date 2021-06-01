@@ -14,16 +14,16 @@
 # Relaciones
 - Relación carta pertenece a formato
 
-![relación carta-expansion](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-expansion.png)
+![relación carta-expansion](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/carta-expansion.png)
 
 - Relación carta tiene formato
 
-![relación carta-formato](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-formato.png)
+![relación carta-formato](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/carta-formato.png)
 
 - Relación expansión posee formato
 
-![relación expansión-formato](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/expansion-formato.png)
+![relación expansión-formato](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/expansion-formato.png)
 
 - Relación Carta Participa Artista
 
-![relacion carta-artista](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/carta-artista.png)
+![relacion carta-artista](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/carta-artista.png)
