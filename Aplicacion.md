@@ -1,5 +1,5 @@
 # Aplicación
-### Estas son las características que va a tener nuestra aplicación para la base de datos de Magic
+Estas son las características que va a tener nuestra aplicación para la base de datos de Magic
 
 ## Indice
 * [Diagramas](https://github.com/crislemen/MagicDB/wiki/Diagramas)
