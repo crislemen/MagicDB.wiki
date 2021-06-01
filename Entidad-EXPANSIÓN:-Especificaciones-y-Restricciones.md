@@ -6,7 +6,7 @@
 - nombre -> nombre de la expansión
 - fecha_lanzamiento -> fecha de lanzamiento de la expansión 
 
-![imagen entidad expansión](https://github.com/crislemen/MagicDB/main/develop/imagenes/relaciones-entidades/entidad-expansion.png)
+![imagen entidad expansión](https://github.com/crislemen/MagicDB/main/main/imagenes/relaciones-entidades/entidad-expansion.png)
 
 ## Restricciones
 
