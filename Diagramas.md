@@ -2,7 +2,10 @@
 ## Casos de Uso
 En nuestra aplicación lo que podemos hacer será buscar una carta e insertar una carta. Por lo que nuestro diagrama de casos de uso quedará de esta manera
 
-![Caso-uso](https://github.com/crislemen/MagicDB/blob/main/imagenes/aplicacion/caso-uso.png)
+{:.center}
+
+![](https://github.com/crislemen/MagicDB/blob/main/imagenes/aplicacion/caso-uso.png)
+
 
 
 ## Diagrama de Estados
