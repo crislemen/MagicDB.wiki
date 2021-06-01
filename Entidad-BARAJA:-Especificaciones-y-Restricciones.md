@@ -10,7 +10,7 @@
 - balance_mana -> balance de mana de la baraja dependiendo del tipo de baraja(pueden haber barajas hasta con uno de mana, pero dependiendo del formato los mínimo recomendable es de 20 para arriba)
 - colores -> colores de la baraja 
 
-![]()
+![](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/entidad-expansion.png)
 
 ## Restricciones
 
