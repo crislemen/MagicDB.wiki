@@ -7,7 +7,7 @@
 - descripción -> descripción de la carta si la hubiese
 - mana_produce -> mana que produce la carta
 
-![imagen de entidad mana](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/entidad-mana.png)
+![imagen de entidad mana](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/entidad-mana.png)
 
 ## Restricciones
 
