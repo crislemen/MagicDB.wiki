@@ -15,7 +15,7 @@ Para la instalación de java  en Windows debemos dirigirnos a la pagina oficial 
 Una vez descargado esto ejecutaremos el archivo descargado y permitimos que haga cambios en nuestro PC y le damos al botón de instalar. Una vez terminado este proceso ya habremos instalado java. Para commprobarla abriremos una cmd y ejecutaremos el siguiente comando:  
 `java -version`
 
-![captura-java](https://github.com/crislemen/MagicDB/blob/develop/imagenes/manual-instalacion/windows/captura1.png)
+![captura-java](https://github.com/crislemen/MagicDB/blob/main/imagenes/manual-instalacion/windows/captura1.png)
 
 
 Si todo a ido correctamente nos debería de funcionar nuestro programa si abrimos el archivo de este.
