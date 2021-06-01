@@ -11,7 +11,7 @@
 - resistencia -> resistencia de la carta(vida)
 - precio -> precio de la carta(dinero real)
 
-![imagen de entidad carta](https://github.com/crislemen/MagicDB/blob/develop/imagenes/relaciones-entidades/entidad-carta.png)
+![imagen de entidad carta](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/entidad-carta.png)
 
 ## Restricciones
 - El nombre de la carta es único en todo el universo de MTG, por tanto no se puede repetir
