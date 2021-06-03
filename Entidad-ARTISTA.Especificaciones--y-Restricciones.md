@@ -1,6 +1,6 @@
 ## Especificaciones
 
-**ARTISTA(codigo,nombre,apellido1,apellido2,numero_artes)**
+ARTISTA(**codigo**,nombre,apellido1,apellido2,numero_artes)
 
 - codigo -> codigo del artista el cual es único
 - nombre -> nombre del artista
