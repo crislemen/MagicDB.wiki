@@ -5,3 +5,9 @@ Como proyecto final de curso de la asignatura BAE del curso de 1º DAW (Desarrol
 - Expansiones
 - Mana
 - Barajas
+
+Por otro lado esta base de datos estará asociada una aplicación en Java siguiendo el modelo MVC(modelo vista controlador), la cual permitirá realizar ciertas operaciones con la base de datos, en nuestro caso hemos implementado solo la operación de buscar cartas acorde a ciertos parámetros, como pueden ser:
+
+- Buscar por ID
+- Buscar por nombre
+- Buscar por coste de mana
