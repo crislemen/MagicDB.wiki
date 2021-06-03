@@ -11,6 +11,8 @@ CARTA(nombre, tipo, fuerza, coste_mana, precio, resistencia, símbolo_expansión
 - símbolo_expansión -> símbolo de la expansión
 - descripción -> descripción que tiene la carta
 
+![entidad-artista](https://github.com/crislemen/MagicDB/blob/main/imagenes/relaciones-entidades/entidad-carta.png)
+
 ## Restricciones
 
 - El nombre de la carta es único en todo el universo de magic, no existen dos carta con el mismo nombre
