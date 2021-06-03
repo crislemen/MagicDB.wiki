@@ -1,6 +1,6 @@
 ## Especificaciones
 
-CARTA(nombre, tipo, fuerza, coste_mana, precio, resistencia, símbolo_expansión, descripción)
+CARTA(**nombre**, tipo, fuerza, coste_mana, precio, resistencia, símbolo_expansión, descripción)
 
 - nombre -> nombre de la carta el cual es único
 - tipo -> tipo de la carta(criatura, humano, etc...)
