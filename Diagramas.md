@@ -1,14 +1,7 @@
 # Diagramas
 ## Casos de Uso
 En nuestra aplicación lo que podemos hacer será buscar una carta e insertar una carta. Por lo que nuestro diagrama de casos de uso quedará de esta manera
-<style>
-.center {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-}
-</style>
-<img class="center" src="https://media.giphy.com/media/3oKIPsx2VAYAgEHC12/giphy.gif">
+
 ![](https://github.com/crislemen/MagicDB/blob/main/imagenes/aplicacion/caso-uso.png)
 
 
