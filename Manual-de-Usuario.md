@@ -1,11 +1,23 @@
 ##  Manual de Usuario
 La aplicación tendrá un menú en el que empezará con 3 opciones:
-* 0.Salir
-* 1.Entrar como administrador
-* 2.Entrar como usuario  
 
-![imagen primer menú](https://github.com/crislemen/MagicDB/blob/main/imagenes/manual-usuario/primer-menu.png)
+<center>
 
+<table>
+   <tr>
+    <td colspan="2">0. Salir</td>
+  </tr>
+  <tr>
+    <td>1.Entrar como administrador</td>
+    <td><img src="https://github.com/crislemen/MagicDB/blob/main/imagenes/manual-usuario/primer-menu.png" /></td>
+  </tr>
+  <tr>
+    <td colspan="2">2.Entrar como usuario </td>
+  </tr>
+</table>
+
+<center>
+ 
 ## Modo Administrador  
 Si elegimos la opción del modo administrador se nos abrirá otro menú en el que nos dará las siguientes opciones:
 * 0.Salir
